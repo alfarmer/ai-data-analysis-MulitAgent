@@ -5,7 +5,7 @@ ipython
 jupyter-client
 jupyter_core
 langchain==0.2.10
-langchain-community==0.2.9
+langchain-community==0.3.27
 langchain-openai==0.1.17
 langgraph==0.1.9
 pandas==2.2.2
